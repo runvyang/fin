@@ -1,0 +1,1368 @@
+{
+  "event_stats": {
+    "rows": 1702,
+    "start_date": "2020-01-02",
+    "end_date": "2026-12-01",
+    "quality_passed": true,
+    "days_oc_drop_5pct": 41,
+    "days_oc_surge_5pct": 63,
+    "days_cc_drop_5pct": 54,
+    "days_cc_surge_5pct": 91,
+    "days_low_vs_open_drop_5pct": 98,
+    "days_high_vs_open_surge_5pct": 118,
+    "days_low_vs_prev_drop_5pct": 132,
+    "days_high_vs_prev_surge_5pct": 169
+  },
+  "resolved_costs": {
+    "HK": {
+      "market": "HK",
+      "commission_rate": 0.0003,
+      "min_commission": 3.0,
+      "stamp_duty_buy": 0.001,
+      "stamp_duty_sell": 0.001,
+      "transfer_fee_rate": 8.5e-05,
+      "slippage_bps": 5.0,
+      "cost_multiplier": 1.0
+    }
+  },
+  "variants_comparison": [
+    {
+      "variant": "A1_EOD_OpenToClose_NextOpen",
+      "total_return": 0.3009475943808393,
+      "cagr": 0.03879075622270767,
+      "annual_volatility": 0.31345548309092164,
+      "sharpe": 0.2809039384366289,
+      "sortino": 0.419793145024176,
+      "max_drawdown": -0.6467280664524961,
+      "max_dd_duration": 1451.0,
+      "avg_dd_duration": 82.6842105263158,
+      "calmar": 0.05998001050965205,
+      "win_rate": 0.7105263157894737,
+      "profit_factor": 1.0996085342516828,
+      "payoff_ratio": 0.44798866210253746,
+      "avg_trade_return": 0.05720988633526728,
+      "avg_holding_days": 39.5,
+      "closed_trades": 38.0,
+      "order_count": 83.0,
+      "annual_turnover": 4.149991173076609,
+      "avg_exposure": 0.4512443654355162,
+      "time_in_market": 0.4606345475910693,
+      "total_commission": 26555.7153507,
+      "total_stamp_duty": 88352.41222900001,
+      "total_transfer_fee": 7509.955039465,
+      "total_fees": 122418.082619165,
+      "total_slippage": 44176.32299999586,
+      "total_costs": 166594.40561916085,
+      "cost_drag_pct": 0.16659440561916086,
+      "benchmark_total_return": -0.2011886175916655,
+      "benchmark_cagr": -0.03197132562421634,
+      "excess_return": 0.5021362119725057,
+      "excess_cagr": 0.07076208184692401,
+      "alpha": 0.09043656598769279,
+      "beta": 0.6362722989234795,
+      "tracking_error": 0.2867050243239942,
+      "information_ratio": 0.32019094768282136,
+      "up_capture": 0.6129606888808674,
+      "down_capture": 0.5490322591705962
+    },
+    {
+      "variant": "A2_EOD_CloseToClose_NextOpen",
+      "total_return": -0.5988653825815582,
+      "cagr": -0.12377721063175495,
+      "annual_volatility": 0.30002424263456473,
+      "sharpe": -0.300085553128809,
+      "sortino": -0.4236564496385571,
+      "max_drawdown": -0.7466950487652344,
+      "max_dd_duration": 1447.0,
+      "avg_dd_duration": 182.66666666666666,
+      "calmar": -0.16576674887082488,
+      "win_rate": 0.5666666666666667,
+      "profit_factor": 0.6556978285368268,
+      "payoff_ratio": 0.5014159865281617,
+      "avg_trade_return": -0.01609301171107612,
+      "avg_holding_days": 35.3,
+      "closed_trades": 30.0,
+      "order_count": 69.0,
+      "annual_turnover": 4.330161007134372,
+      "avg_exposure": 0.39698114494094183,
+      "time_in_market": 0.40599294947121034,
+      "total_commission": 14429.3671623,
+      "total_stamp_duty": 48027.85015599999,
+      "total_transfer_fee": 4082.3672632599996,
+      "total_fees": 66539.58458155999,
+      "total_slippage": 24013.797999997845,
+      "total_costs": 90553.38258155783,
+      "cost_drag_pct": 0.09055338258155783,
+      "benchmark_total_return": -0.2011886175916655,
+      "benchmark_cagr": -0.03197132562421634,
+      "excess_return": -0.39767676498989357,
+      "excess_cagr": -0.09180588500753895,
+      "alpha": -0.08775352406007739,
+      "beta": 0.6079297826411889,
+      "tracking_error": 0.27802711667848534,
+      "information_ratio": -0.31034191238221853,
+      "up_capture": 0.503739531816443,
+      "down_capture": 0.5661077840898878
+    },
+    {
+      "variant": "B1_IntradayLimit_vsOpen",
+      "total_return": 0.18547980176305767,
+      "cagr": 0.02491782466435688,
+      "annual_volatility": 0.2972661222531908,
+      "sharpe": 0.2331987986222479,
+      "sortino": 0.33947399185854266,
+      "max_drawdown": -0.46044922925033727,
+      "max_dd_duration": 1001.0,
+      "avg_dd_duration": 123.53846153846153,
+      "calmar": 0.05411633483440917,
+      "win_rate": 0.5555555555555556,
+      "profit_factor": 1.094441630289095,
+      "payoff_ratio": 0.875553304231276,
+      "avg_trade_return": 0.010996591024478034,
+      "avg_holding_days": 23.37037037037037,
+      "closed_trades": 54.0,
+      "order_count": 109.0,
+      "annual_turnover": 7.8809379029395465,
+      "avg_exposure": 0.4957995778813991,
+      "time_in_market": 0.5070505287896592,
+      "total_commission": 31695.006690314996,
+      "total_stamp_duty": 105650.02230105,
+      "total_transfer_fee": 8980.251895589248,
+      "total_fees": 146325.28088695422,
+      "total_slippage": 52824.817349993325,
+      "total_costs": 199150.09823694755,
+      "cost_drag_pct": 0.19915009823694754,
+      "benchmark_total_return": -0.2011886175916655,
+      "benchmark_cagr": -0.03197132562421634,
+      "excess_return": 0.38666841935472407,
+      "excess_cagr": 0.05688915028857322,
+      "alpha": 0.07151591964313433,
+      "beta": 0.5850999972396191,
+      "tracking_error": 0.27989517873204683,
+      "information_ratio": 0.2610676490766648,
+      "up_capture": 0.6563680539950193,
+      "down_capture": 0.6055764000970464
+    },
+    {
+      "variant": "B2_IntradayLimit_vsPrevClose",
+      "total_return": -0.6022092887619085,
+      "cagr": -0.12483758908567699,
+      "annual_volatility": 0.3011576805743225,
+      "sharpe": -0.30104519855592204,
+      "sortino": -0.4120230700630648,
+      "max_drawdown": -0.6971410819909434,
+      "max_dd_duration": 1685.0,
+      "avg_dd_duration": 1685.0,
+      "calmar": -0.1790707681853395,
+      "win_rate": 0.546875,
+      "profit_factor": 0.6622016764569973,
+      "payoff_ratio": 0.5486813890643693,
+      "avg_trade_return": -0.008262160364028564,
+      "avg_holding_days": 18.609375,
+      "closed_trades": 64.0,
+      "order_count": 129.0,
+      "annual_turnover": 9.460384829078475,
+      "avg_exposure": 0.46798316402897266,
+      "time_in_market": 0.4800235017626322,
+      "total_commission": 21751.639475505,
+      "total_stamp_duty": 72505.46491835,
+      "total_transfer_fee": 6162.964518059751,
+      "total_fees": 100420.06891191474,
+      "total_slippage": 36252.519849996526,
+      "total_costs": 136672.58876191126,
+      "cost_drag_pct": 0.13667258876191127,
+      "benchmark_total_return": -0.2011886175916655,
+      "benchmark_cagr": -0.03197132562421634,
+      "excess_return": -0.40102067117024165,
+      "excess_cagr": -0.09286626346146021,
+      "alpha": -0.08829310000701701,
+      "beta": 0.6318150001053772,
+      "tracking_error": 0.2741651050167461,
+      "information_ratio": -0.31700824953963136,
+      "up_capture": 0.6019160911833452,
+      "down_capture": 0.6644690353722732
+    },
+    {
+      "variant": "Baseline_BuyAndHold_1810HK",
+      "total_return": 1.284371204601785,
+      "cagr": 0.12692974750497754,
+      "annual_volatility": 0.4590639953530859,
+      "sharpe": 0.49499144173224685,
+      "sortino": 0.7495182116704199,
+      "max_drawdown": -0.7528292387059023,
+      "max_dd_duration": 981.0,
+      "avg_dd_duration": 65.76,
+      "calmar": 0.1686036367598675,
+      "win_rate": 0.9565217391304348,
+      "profit_factor": 545.3512481923543,
+      "payoff_ratio": 24.78869309965247,
+      "avg_trade_return": 1.2127922572961394,
+      "avg_holding_days": 1234.891304347826,
+      "closed_trades": 46.0,
+      "order_count": 92.0,
+      "annual_turnover": 0.04967727797400421,
+      "avg_exposure": 0.9794850693248796,
+      "time_in_market": 0.999412455934195,
+      "total_commission": 568.647579,
+      "total_stamp_duty": 1422.325179,
+      "total_transfer_fee": 120.89764021500001,
+      "total_fees": 2111.8703982149996,
+      "total_slippage": 710.924999999919,
+      "total_costs": 2822.7953982149184,
+      "cost_drag_pct": 0.0028227953982149184,
+      "benchmark_total_return": -0.2011886175916655,
+      "benchmark_cagr": -0.03197132562421634,
+      "excess_return": 1.4855598221934496,
+      "excess_cagr": 0.15890107312919366,
+      "alpha": 0.2319996133652574,
+      "beta": 1.2713422777179317,
+      "tracking_error": 0.3462167727777866,
+      "information_ratio": 0.6671606946506067,
+      "up_capture": 1.3802698741134602,
+      "down_capture": 1.2158247287956763
+    }
+  ],
+  "validation_A1_open_to_close": {
+    "newey_west": {
+      "mean_daily": 0.0003494082528761747,
+      "t_stat": 0.7596696446046146,
+      "p_value": 0.4475573449279806,
+      "lags": 7.0
+    },
+    "bootstrap": {
+      "n_samples": 1000,
+      "block_size": 10,
+      "observed": {
+        "sharpe": 0.2809039384366289,
+        "cagr": 0.03879075622270767,
+        "max_drawdown": -0.6467280664524955
+      },
+      "sharpe": {
+        "mean": 0.27878154824076734,
+        "std": 0.37297932802964173,
+        "p05": -0.34258031122408056,
+        "p50": 0.2788353730346649,
+        "p95": 0.8703765224233019,
+        "ci95_low": -0.47689022342686616,
+        "ci95_high": 1.0020611643682686
+      },
+      "cagr": {
+        "mean": 0.046948206956717094,
+        "std": 0.1221831455450352,
+        "p05": -0.14377504225862406,
+        "p50": 0.037538256749611754,
+        "p95": 0.25356122376473683,
+        "ci95_low": -0.179916743486987,
+        "ci95_high": 0.3072431036400868
+      },
+      "max_drawdown": {
+        "mean": -0.5421425766200177,
+        "std": 0.13691346382487118,
+        "p05": -0.7916305837790242,
+        "p50": -0.533021075935484,
+        "p95": -0.33163024693007664,
+        "ci95_low": -0.8301029675364742,
+        "ci95_high": -0.3090002426634122
+      },
+      "prob_positive_sharpe": 0.786
+    },
+    "permutation": {
+      "observed_sharpe": 0.2809039384366289,
+      "null_mean_sharpe": 0.01448545258182681,
+      "null_p95_sharpe": 0.6330627650475462,
+      "p_value": 0.24151696606786427,
+      "n_samples": 500.0
+    },
+    "psr": {
+      "psr": 0.7675592873427726,
+      "z_score": 0.7308325725236372,
+      "sharpe_annual": 0.2809039384366289,
+      "skewness": 0.22576665359842446,
+      "kurtosis": 16.305789637854424
+    },
+    "cost_sensitivity": {
+      "breakeven_multiplier_cagr": null,
+      "breakeven_multiplier_sharpe": null,
+      "levels": [
+        {
+          "cost_multiplier": 0.0,
+          "total_return": 0.43559799999999993,
+          "cagr": 0.05369603335094819,
+          "sharpe": 0.3274021441355196,
+          "sortino": 0.4909981029399315,
+          "max_drawdown": -0.6395706824963077,
+          "total_fees": 0.0,
+          "total_slippage": 0.0
+        },
+        {
+          "cost_multiplier": 0.5,
+          "total_return": 0.3664099140960073,
+          "cagr": 0.04619408945918613,
+          "sharpe": 0.30406809580921246,
+          "sortino": 0.4552556952826331,
+          "max_drawdown": -0.6431861754599684,
+          "total_fees": 62683.306403988754,
+          "total_slippage": 22620.779500003133
+        },
+        {
+          "cost_multiplier": 1.0,
+          "total_return": 0.3009475943808393,
+          "cagr": 0.03879075622270767,
+          "sharpe": 0.2809039384366289,
+          "sortino": 0.419793145024176,
+          "max_drawdown": -0.6467280664524961,
+          "total_fees": 122418.082619165,
+          "total_slippage": 44176.32299999586
+        },
+        {
+          "cost_multiplier": 1.5,
+          "total_return": 0.2369066827829549,
+          "cagr": 0.03123313188750476,
+          "sharpe": 0.2570717103731876,
+          "sortino": 0.3834868366089692,
+          "max_drawdown": -0.6506539596991412,
+          "total_fees": 179046.87371704128,
+          "total_slippage": 64604.44350000277
+        },
+        {
+          "cost_multiplier": 2.0,
+          "total_return": 0.1764306288219657,
+          "cagr": 0.023782409203147337,
+          "sharpe": 0.2334357071313888,
+          "sortino": 0.347583054031524,
+          "max_drawdown": -0.6547362700159653,
+          "total_fees": 232949.03517804004,
+          "total_slippage": 84048.33599999474
+        },
+        {
+          "cost_multiplier": 3.0,
+          "total_return": 0.06436271490654955,
+          "cagr": 0.00906376727942848,
+          "sharpe": 0.18628768736306767,
+          "sortino": 0.2762860087461106,
+          "max_drawdown": -0.6624261836264169,
+          "total_fees": 332944.78509345005,
+          "total_slippage": 120112.50000000076
+        }
+      ]
+    },
+    "regimes": [
+      {
+        "dimension": "trend_regime",
+        "regime": "Sideways",
+        "days": 617,
+        "pct_time": 0.3625146886016451,
+        "ann_return": 0.07930884020957876,
+        "ann_vol": 0.3042061493621639,
+        "sharpe": 0.2607075510336246,
+        "daily_win_rate": 0.19286871961102106,
+        "benchmark_ann_return": 0.013386083926272118,
+        "excess_ann_return": 0.06592275628330664
+      },
+      {
+        "dimension": "trend_regime",
+        "regime": "Bear",
+        "days": 622,
+        "pct_time": 0.3654524089306698,
+        "ann_return": -0.14218188662377543,
+        "ann_vol": 0.31672692087834114,
+        "sharpe": -0.4489100144360299,
+        "daily_win_rate": 0.2861736334405145,
+        "benchmark_ann_return": -0.5265581371770495,
+        "excess_ann_return": 0.38437625055327407
+      },
+      {
+        "dimension": "trend_regime",
+        "regime": "Bull",
+        "days": 463,
+        "pct_time": 0.2720329024676851,
+        "ann_return": 0.40899822108484024,
+        "ann_vol": 0.3206752330810808,
+        "sharpe": 1.2754281556300529,
+        "daily_win_rate": 0.21166306695464362,
+        "benchmark_ann_return": 0.675763160414678,
+        "excess_ann_return": -0.26676493932983775
+      },
+      {
+        "dimension": "vol_regime",
+        "regime": "Low Vol",
+        "days": 959,
+        "pct_time": 0.563454759106933,
+        "ann_return": 0.12136719928595478,
+        "ann_vol": 0.267282651248541,
+        "sharpe": 0.45407810315791036,
+        "daily_win_rate": 0.22210636079249219,
+        "benchmark_ann_return": 0.025202080122804338,
+        "excess_ann_return": 0.09616511916315044
+      },
+      {
+        "dimension": "vol_regime",
+        "regime": "High Vol",
+        "days": 743,
+        "pct_time": 0.43654524089306695,
+        "ann_return": 0.04504906214854939,
+        "ann_vol": 0.36468318964916707,
+        "sharpe": 0.12352930825215042,
+        "daily_win_rate": 0.2449528936742934,
+        "benchmark_ann_return": -0.04111763002340289,
+        "excess_ann_return": 0.08616669217195227
+      }
+    ],
+    "is_oos": {
+      "split_date": "2024-11-04",
+      "oos_start_date": "2024-11-12",
+      "selected_params": {
+        "drop_pct": 0.04,
+        "surge_pct": 0.07
+      },
+      "is_sharpe": 1.024045784707776,
+      "oos_sharpe": 0.04289749534247029,
+      "is_cagr": 0.4067616070502784,
+      "oos_cagr": -0.07542144051603694,
+      "is_max_drawdown": -0.6763007450233256,
+      "oos_max_drawdown": -0.6356995553322395,
+      "sharpe_degradation": 0.04189021231576244,
+      "cagr_degradation": -0.18541927067053393
+    },
+    "walk_forward": {
+      "n_folds": 12,
+      "oos_metrics": {
+        "total_return": 0.6697576801054479,
+        "cagr": 0.09117824837114696,
+        "annual_volatility": 0.2867619904976446,
+        "sharpe": 0.4560283928012186,
+        "sortino": 0.6735455528983387,
+        "max_drawdown": -0.5526065309657529,
+        "max_dd_duration": 934.0,
+        "avg_dd_duration": 107.07692307692308,
+        "calmar": 0.16499668979988516
+      },
+      "wfe_cagr": 0.11439418088327137,
+      "wfe_sharpe": 0.2842315465599891,
+      "folds": [
+        {
+          "fold": 0,
+          "train_start": "2020-01-02",
+          "train_end": "2021-01-07",
+          "test_start": "2021-01-15",
+          "test_end": "2021-07-21",
+          "selected_params": {
+            "drop_pct": 0.04,
+            "surge_pct": 0.07
+          },
+          "is_cagr": 2.4611886720975655,
+          "is_sharpe": 2.9498155182327603,
+          "oos_cagr": -0.13926795276482629,
+          "oos_sharpe": -0.14604939096808578,
+          "oos_total_return": -0.073908647737575,
+          "oos_max_drawdown": -0.31157081577196466
+        },
+        {
+          "fold": 1,
+          "train_start": "2020-07-08",
+          "train_end": "2021-07-14",
+          "test_start": "2021-07-22",
+          "test_end": "2022-01-20",
+          "selected_params": {
+            "drop_pct": 0.04,
+            "surge_pct": 0.07
+          },
+          "is_cagr": 1.4588721048299744,
+          "is_sharpe": 2.1076850994591863,
+          "oos_cagr": -0.5104320568587641,
+          "oos_sharpe": -2.021349071096092,
+          "oos_total_return": -0.2994530205256499,
+          "oos_max_drawdown": -0.35159671952777505
+        },
+        {
+          "fold": 2,
+          "train_start": "2021-01-08",
+          "train_end": "2022-01-13",
+          "test_start": "2022-01-21",
+          "test_end": "2022-07-29",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.08
+          },
+          "is_cagr": 0.0,
+          "is_sharpe": 0.0,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        },
+        {
+          "fold": 3,
+          "train_start": "2021-07-15",
+          "train_end": "2022-07-22",
+          "test_start": "2022-08-01",
+          "test_end": "2023-02-02",
+          "selected_params": {
+            "drop_pct": 0.07,
+            "surge_pct": 0.08
+          },
+          "is_cagr": 0.20969651704650993,
+          "is_sharpe": 1.1444244521037996,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        },
+        {
+          "fold": 4,
+          "train_start": "2022-01-14",
+          "train_end": "2023-01-26",
+          "test_start": "2023-02-03",
+          "test_end": "2023-08-08",
+          "selected_params": {
+            "drop_pct": 0.04,
+            "surge_pct": 0.03
+          },
+          "is_cagr": 0.4504266297310411,
+          "is_sharpe": 1.3676025653384334,
+          "oos_cagr": -0.05637760150845905,
+          "oos_sharpe": -0.2018902200006756,
+          "oos_total_return": -0.029118445641049484,
+          "oos_max_drawdown": -0.13987784761881406
+        },
+        {
+          "fold": 5,
+          "train_start": "2022-07-25",
+          "train_end": "2023-08-01",
+          "test_start": "2023-08-09",
+          "test_end": "2024-02-09",
+          "selected_params": {
+            "drop_pct": 0.03,
+            "surge_pct": 0.03
+          },
+          "is_cagr": 0.42910692846923393,
+          "is_sharpe": 1.2872920957381229,
+          "oos_cagr": -0.3079156298883513,
+          "oos_sharpe": -1.401711101503313,
+          "oos_total_return": -0.16923576377863947,
+          "oos_max_drawdown": -0.2737470247255337
+        },
+        {
+          "fold": 6,
+          "train_start": "2023-01-27",
+          "train_end": "2024-02-02",
+          "test_start": "2024-02-14",
+          "test_end": "2024-08-16",
+          "selected_params": {
+            "drop_pct": 0.04,
+            "surge_pct": 0.07
+          },
+          "is_cagr": 0.15359744413118026,
+          "is_sharpe": 0.5907477854880294,
+          "oos_cagr": 0.9088082011993732,
+          "oos_sharpe": 1.8436570334875964,
+          "oos_total_return": 0.3849627360171801,
+          "oos_max_drawdown": -0.2043151871316229
+        },
+        {
+          "fold": 7,
+          "train_start": "2023-08-02",
+          "train_end": "2024-08-09",
+          "test_start": "2024-08-19",
+          "test_end": "2025-02-24",
+          "selected_params": {
+            "drop_pct": 0.03,
+            "surge_pct": 0.05
+          },
+          "is_cagr": 0.5099278343764106,
+          "is_sharpe": 1.4216905935712936,
+          "oos_cagr": 3.674260702056949,
+          "oos_sharpe": 4.533913585530383,
+          "oos_total_return": 1.220984359839131,
+          "oos_max_drawdown": -0.05766077700300554
+        },
+        {
+          "fold": 8,
+          "train_start": "2024-02-05",
+          "train_end": "2025-02-17",
+          "test_start": "2025-02-25",
+          "test_end": "2025-08-27",
+          "selected_params": {
+            "drop_pct": 0.03,
+            "surge_pct": 0.05
+          },
+          "is_cagr": 2.5002643265662803,
+          "is_sharpe": 3.773733885616979,
+          "oos_cagr": 0.07597986380440136,
+          "oos_sharpe": 0.4074715074967275,
+          "oos_total_return": 0.03737248590062525,
+          "oos_max_drawdown": -0.36618246024049206
+        },
+        {
+          "fold": 9,
+          "train_start": "2024-08-12",
+          "train_end": "2025-08-20",
+          "test_start": "2025-08-28",
+          "test_end": "2026-03-04",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.07
+          },
+          "is_cagr": 1.2382634648465056,
+          "is_sharpe": 3.0723718096741868,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        },
+        {
+          "fold": 10,
+          "train_start": "2025-02-18",
+          "train_end": "2026-02-25",
+          "test_start": "2026-03-05",
+          "test_end": "2026-09-07",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.08
+          },
+          "is_cagr": 0.15174831614463646,
+          "is_sharpe": 1.4809521040419438,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        },
+        {
+          "fold": 11,
+          "train_start": "2025-08-21",
+          "train_end": "2026-08-31",
+          "test_start": "2026-09-08",
+          "test_end": "2026-12-01",
+          "selected_params": {
+            "drop_pct": 0.07,
+            "surge_pct": 0.03
+          },
+          "is_cagr": 0.001546207576629488,
+          "is_sharpe": 0.05679226906918124,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        }
+      ]
+    },
+    "parameter_robustness": {
+      "metric": "sharpe",
+      "n_trials": 36,
+      "best_params": {
+        "drop_pct": 0.08,
+        "surge_pct": 0.07
+      },
+      "best_value": 1.0784476660131117,
+      "median_value": 0.42364247003697003,
+      "neighbor_mean_value": 0.5472589329460453,
+      "stability_ratio": 0.5074506164672731,
+      "profitable_fraction": 0.8888888888888888,
+      "metric_std": 0.3043764297656353
+    },
+    "deflated_sharpe": {
+      "dsr": 0.8811310684281625,
+      "expected_max_sharpe_null": 0.653658105451646,
+      "n_trials": 36.0,
+      "sharpe_annual": 1.0784476660131117,
+      "skewness": 2.615993731502347,
+      "kurtosis": 45.63363145786152
+    },
+    "cscv_pbo": {
+      "pbo": 0.7428571428571429,
+      "mean_logit": -0.9190861771332727,
+      "median_logit": -0.925769475828699,
+      "mean_is_best_sharpe": 1.1982371409219057,
+      "mean_oos_selected_sharpe": 0.10671883286232121,
+      "prob_oos_loss": 0.4,
+      "n_blocks": 8,
+      "n_combinations": 70,
+      "n_trials": 36
+    },
+    "multiple_testing_bh_top5": [
+      {
+        "trial_id": "trial_0034",
+        "t_stat": 2.5939382739418178,
+        "raw_p_value": 0.009569807911575134,
+        "adjusted_p_value": 0.34451308481670484,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0035",
+        "t_stat": 1.714241414113657,
+        "raw_p_value": 0.08666656607371115,
+        "adjusted_p_value": 0.4211384991748357,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0033",
+        "t_stat": 2.2284662797823795,
+        "raw_p_value": 0.025979694225044536,
+        "adjusted_p_value": 0.4211384991748357,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0002",
+        "t_stat": 1.6399305693749784,
+        "raw_p_value": 0.10120450470773279,
+        "adjusted_p_value": 0.4211384991748357,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0004",
+        "t_stat": 1.620619454479079,
+        "raw_p_value": 0.10528462479370893,
+        "adjusted_p_value": 0.4211384991748357,
+        "method": "bh"
+      }
+    ]
+  },
+  "validation_A2_close_to_close": {
+    "newey_west": {
+      "mean_daily": -0.0003572735746152593,
+      "t_stat": -0.8211196942049546,
+      "p_value": 0.4116931561048722,
+      "lags": 7.0
+    },
+    "bootstrap": {
+      "n_samples": 1000,
+      "block_size": 10,
+      "observed": {
+        "sharpe": -0.300085553128809,
+        "cagr": -0.12377721063175529,
+        "max_drawdown": -0.7466950487652346
+      },
+      "sharpe": {
+        "mean": -0.28878703116133864,
+        "std": 0.37332349607517534,
+        "p05": -0.9004558553053433,
+        "p50": -0.2959491866698857,
+        "p95": 0.32735055701153687,
+        "ci95_low": -1.001439176897287,
+        "ci95_high": 0.4356839969876764
+      },
+      "cagr": {
+        "mean": -0.11781118231824002,
+        "std": 0.1009175772967027,
+        "p05": -0.2769908308928883,
+        "p50": -0.12414387457438203,
+        "p95": 0.054155564756348674,
+        "ci95_low": -0.300136721446159,
+        "ci95_high": 0.08608045242008608
+      },
+      "max_drawdown": {
+        "mean": -0.7074245723953718,
+        "std": 0.1437650465766189,
+        "p05": -0.9120435573479095,
+        "p50": -0.7243366916833069,
+        "p95": -0.45091790998022846,
+        "ci95_low": -0.9319881245809369,
+        "ci95_high": -0.40194021709808
+      },
+      "prob_positive_sharpe": 0.221
+    },
+    "permutation": {
+      "observed_sharpe": -0.300085553128809,
+      "null_mean_sharpe": -0.008222726439871927,
+      "null_p95_sharpe": 0.5809084452250919,
+      "p_value": 0.8003992015968064,
+      "n_samples": 500.0
+    },
+    "psr": {
+      "psr": 0.21784906541122806,
+      "z_score": -0.7794781041785476,
+      "sharpe_annual": -0.300085553128809,
+      "skewness": -0.057931273074115254,
+      "kurtosis": 18.056071411611534
+    },
+    "cost_sensitivity": {
+      "breakeven_multiplier_cagr": 0.0,
+      "breakeven_multiplier_sharpe": 0.0,
+      "levels": [
+        {
+          "cost_multiplier": 0.0,
+          "total_return": -0.55387,
+          "cagr": -0.11019799323992441,
+          "sharpe": -0.24707687000423958,
+          "sortino": -0.3500816926253709,
+          "max_drawdown": -0.7273459980444197,
+          "total_fees": 0.0,
+          "total_slippage": 0.0
+        },
+        {
+          "cost_multiplier": 0.5,
+          "total_return": -0.5770182486098769,
+          "cagr": -0.11702963225128038,
+          "sharpe": -0.2738403704441246,
+          "sortino": -0.38732701103560424,
+          "max_drawdown": -0.7371385635596516,
+          "total_fees": 34120.305109876244,
+          "total_slippage": 12311.943500001604
+        },
+        {
+          "cost_multiplier": 1.0,
+          "total_return": -0.5988653825815582,
+          "cagr": -0.12377721063175495,
+          "sharpe": -0.300085553128809,
+          "sortino": -0.4236564496385571,
+          "max_drawdown": -0.7466950487652344,
+          "total_fees": 66539.58458155999,
+          "total_slippage": 24013.797999997845
+        },
+        {
+          "cost_multiplier": 1.5,
+          "total_return": -0.6213883898462351,
+          "cagr": -0.13107100376365388,
+          "sharpe": -0.3283390262254213,
+          "sortino": -0.46254882404689457,
+          "max_drawdown": -0.7568888836498978,
+          "total_fees": 97429.01134623375,
+          "total_slippage": 35161.37850000135
+        },
+        {
+          "cost_multiplier": 2.0,
+          "total_return": -0.6392073379655971,
+          "cagr": -0.1371092936910081,
+          "sharpe": -0.3518861873777637,
+          "sortino": -0.4947578437750922,
+          "max_drawdown": -0.7646412268831594,
+          "total_fees": 127099.89796559999,
+          "total_slippage": 45867.43999999753
+        },
+        {
+          "cost_multiplier": 3.0,
+          "total_return": -0.6764609559650808,
+          "cagr": -0.15060598100233047,
+          "sharpe": -0.4052887455824381,
+          "sortino": -0.5675318081705347,
+          "max_drawdown": -0.781724905546406,
+          "total_fees": 182337.92396508,
+          "total_slippage": 65779.0320000001
+        }
+      ]
+    },
+    "regimes": [
+      {
+        "dimension": "trend_regime",
+        "regime": "Sideways",
+        "days": 617,
+        "pct_time": 0.3625146886016451,
+        "ann_return": -0.22822444764134675,
+        "ann_vol": 0.30157511971672274,
+        "sharpe": -0.7567747891660421,
+        "daily_win_rate": 0.18152350081037277,
+        "benchmark_ann_return": 0.013386083926272118,
+        "excess_ann_return": -0.24161053156761886
+      },
+      {
+        "dimension": "trend_regime",
+        "regime": "Bear",
+        "days": 622,
+        "pct_time": 0.3654524089306698,
+        "ann_return": -0.13697644069173617,
+        "ann_vol": 0.3036121222327207,
+        "sharpe": -0.4511560331795409,
+        "daily_win_rate": 0.23311897106109325,
+        "benchmark_ann_return": -0.5265581371770495,
+        "excess_ann_return": 0.38958169648531327
+      },
+      {
+        "dimension": "trend_regime",
+        "regime": "Bull",
+        "days": 463,
+        "pct_time": 0.2720329024676851,
+        "ann_return": 0.1571873975338826,
+        "ann_vol": 0.2930751382566548,
+        "sharpe": 0.5363382184818039,
+        "daily_win_rate": 0.1771058315334773,
+        "benchmark_ann_return": 0.675763160414678,
+        "excess_ann_return": -0.5185757628807954
+      },
+      {
+        "dimension": "vol_regime",
+        "regime": "Low Vol",
+        "days": 959,
+        "pct_time": 0.563454759106933,
+        "ann_return": 0.030276517198968855,
+        "ann_vol": 0.2593563929394314,
+        "sharpe": 0.1167371155028342,
+        "daily_win_rate": 0.19186652763295098,
+        "benchmark_ann_return": 0.025202080122804338,
+        "excess_ann_return": 0.005074437076164517
+      },
+      {
+        "dimension": "vol_regime",
+        "regime": "High Vol",
+        "days": 743,
+        "pct_time": 0.43654524089306695,
+        "ann_return": -0.2453179612928591,
+        "ann_vol": 0.34545174558017405,
+        "sharpe": -0.7101366961711432,
+        "daily_win_rate": 0.20861372812920592,
+        "benchmark_ann_return": -0.04111763002340289,
+        "excess_ann_return": -0.2042003312694562
+      }
+    ],
+    "is_oos": {
+      "split_date": "2024-11-04",
+      "oos_start_date": "2024-11-12",
+      "selected_params": {
+        "drop_pct": 0.07,
+        "surge_pct": 0.07
+      },
+      "is_sharpe": 1.2211605997098436,
+      "oos_sharpe": -0.2600272298284278,
+      "is_cagr": 0.3135698121522179,
+      "oos_cagr": -0.12284758696849796,
+      "is_max_drawdown": -0.31217209786927,
+      "oos_max_drawdown": -0.617493724366178,
+      "sharpe_degradation": -0.21293450664082358,
+      "cagr_degradation": -0.39177108958710405
+    },
+    "walk_forward": {
+      "n_folds": 12,
+      "oos_metrics": {
+        "total_return": 0.08030286898196026,
+        "cagr": 0.013233316658386451,
+        "annual_volatility": 0.27906438883021056,
+        "sharpe": 0.18785649638416016,
+        "sortino": 0.2811869793967213,
+        "max_drawdown": -0.6918364860588704,
+        "max_dd_duration": 420.0,
+        "avg_dd_duration": 57.285714285714285,
+        "calmar": 0.019127809713783136
+      },
+      "wfe_cagr": 0.019466500842871097,
+      "wfe_sharpe": 0.11242796143328346,
+      "folds": [
+        {
+          "fold": 0,
+          "train_start": "2020-01-02",
+          "train_end": "2021-01-07",
+          "test_start": "2021-01-15",
+          "test_end": "2021-07-21",
+          "selected_params": {
+            "drop_pct": 0.04,
+            "surge_pct": 0.07
+          },
+          "is_cagr": 2.0359818369796936,
+          "is_sharpe": 2.5770153039374315,
+          "oos_cagr": -0.17396289335375692,
+          "oos_sharpe": -0.2696167623746503,
+          "oos_total_return": -0.09321236165499969,
+          "oos_max_drawdown": -0.31157081577196466
+        },
+        {
+          "fold": 1,
+          "train_start": "2020-07-08",
+          "train_end": "2021-07-14",
+          "test_start": "2021-07-22",
+          "test_end": "2022-01-20",
+          "selected_params": {
+            "drop_pct": 0.07,
+            "surge_pct": 0.06
+          },
+          "is_cagr": 1.172897725981529,
+          "is_sharpe": 2.482471069174896,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        },
+        {
+          "fold": 2,
+          "train_start": "2021-01-08",
+          "train_end": "2022-01-13",
+          "test_start": "2022-01-21",
+          "test_end": "2022-07-29",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.05
+          },
+          "is_cagr": 0.2384680843778162,
+          "is_sharpe": 2.1290389682242705,
+          "oos_cagr": 0.4545485170217205,
+          "oos_sharpe": 1.6194640118819121,
+          "oos_total_return": 0.21395987264932037,
+          "oos_max_drawdown": -0.031583292257929774
+        },
+        {
+          "fold": 3,
+          "train_start": "2021-07-15",
+          "train_end": "2022-07-22",
+          "test_start": "2022-08-01",
+          "test_end": "2023-02-02",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.08
+          },
+          "is_cagr": 0.20969651704650993,
+          "is_sharpe": 1.1444244521037996,
+          "oos_cagr": 0.6681013089396577,
+          "oos_sharpe": 1.8193436110283425,
+          "oos_total_return": 0.29585434628825524,
+          "oos_max_drawdown": -0.14042514968918218
+        },
+        {
+          "fold": 4,
+          "train_start": "2022-01-14",
+          "train_end": "2023-01-26",
+          "test_start": "2023-02-03",
+          "test_end": "2023-08-08",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.08
+          },
+          "is_cagr": 0.5512340138645788,
+          "is_sharpe": 1.7249306671339624,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        },
+        {
+          "fold": 5,
+          "train_start": "2022-07-25",
+          "train_end": "2023-08-01",
+          "test_start": "2023-08-09",
+          "test_end": "2024-02-09",
+          "selected_params": {
+            "drop_pct": 0.05,
+            "surge_pct": 0.03
+          },
+          "is_cagr": 0.1350522047565479,
+          "is_sharpe": 1.3164261105332198,
+          "oos_cagr": -0.00037911251639666244,
+          "oos_sharpe": 0.07520490368590116,
+          "oos_total_return": -0.0001910014124294479,
+          "oos_max_drawdown": -0.09812180178285446
+        },
+        {
+          "fold": 6,
+          "train_start": "2023-01-27",
+          "train_end": "2024-02-02",
+          "test_start": "2024-02-14",
+          "test_end": "2024-08-16",
+          "selected_params": {
+            "drop_pct": 0.05,
+            "surge_pct": 0.03
+          },
+          "is_cagr": 0.05967583816236832,
+          "is_sharpe": 0.5525366928769608,
+          "oos_cagr": 0.050150102490904125,
+          "oos_sharpe": 0.7856253893416468,
+          "oos_total_return": 0.024957107357520103,
+          "oos_max_drawdown": -0.045318483353914196
+        },
+        {
+          "fold": 7,
+          "train_start": "2023-08-02",
+          "train_end": "2024-08-09",
+          "test_start": "2024-08-19",
+          "test_end": "2025-02-24",
+          "selected_params": {
+            "drop_pct": 0.03,
+            "surge_pct": 0.06
+          },
+          "is_cagr": 0.7011154019470212,
+          "is_sharpe": 1.7494680559648688,
+          "oos_cagr": 2.2585396195824106,
+          "oos_sharpe": 4.022250316591793,
+          "oos_total_return": 0.8427469591656553,
+          "oos_max_drawdown": -0.05454048692668756
+        },
+        {
+          "fold": 8,
+          "train_start": "2024-02-05",
+          "train_end": "2025-02-17",
+          "test_start": "2025-02-25",
+          "test_end": "2025-08-27",
+          "selected_params": {
+            "drop_pct": 0.03,
+            "surge_pct": 0.05
+          },
+          "is_cagr": 2.039971717085324,
+          "is_sharpe": 3.6603476643188193,
+          "oos_cagr": -0.23302066971007507,
+          "oos_sharpe": -0.335084078943074,
+          "oos_total_return": -0.12446494721552437,
+          "oos_max_drawdown": -0.36700446164091616
+        },
+        {
+          "fold": 9,
+          "train_start": "2024-08-12",
+          "train_end": "2025-08-20",
+          "test_start": "2025-08-28",
+          "test_end": "2026-03-04",
+          "selected_params": {
+            "drop_pct": 0.07,
+            "surge_pct": 0.07
+          },
+          "is_cagr": 1.1041310334605883,
+          "is_sharpe": 2.9277328128840434,
+          "oos_cagr": -0.648779163374444,
+          "oos_sharpe": -3.3813159391503995,
+          "oos_total_return": -0.41641661402679997,
+          "oos_max_drawdown": -0.42586651684419075
+        },
+        {
+          "fold": 10,
+          "train_start": "2025-02-18",
+          "train_end": "2026-02-25",
+          "test_start": "2026-03-05",
+          "test_end": "2026-09-07",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.08
+          },
+          "is_cagr": -0.07176940177104452,
+          "is_sharpe": -0.06274699860117454,
+          "oos_cagr": -0.3784926588281413,
+          "oos_sharpe": -1.2309066428972935,
+          "oos_total_return": -0.2150996477376198,
+          "oos_max_drawdown": -0.40286984917194346
+        },
+        {
+          "fold": 11,
+          "train_start": "2025-08-21",
+          "train_end": "2026-08-31",
+          "test_start": "2026-09-08",
+          "test_end": "2026-12-01",
+          "selected_params": {
+            "drop_pct": 0.08,
+            "surge_pct": 0.03
+          },
+          "is_cagr": -0.018861515191594402,
+          "is_sharpe": -0.15077908977769586,
+          "oos_cagr": 0.0,
+          "oos_sharpe": 0.0,
+          "oos_total_return": 0.0,
+          "oos_max_drawdown": 0.0
+        }
+      ]
+    },
+    "parameter_robustness": {
+      "metric": "sharpe",
+      "n_trials": 36,
+      "best_params": {
+        "drop_pct": 0.07,
+        "surge_pct": 0.07
+      },
+      "best_value": 0.7120055924407513,
+      "median_value": 0.2599382458901841,
+      "neighbor_mean_value": 0.4785607560999843,
+      "stability_ratio": 0.6721306141142523,
+      "profitable_fraction": 0.8333333333333334,
+      "metric_std": 0.25663749872450686
+    },
+    "deflated_sharpe": {
+      "dsr": 0.6670347229316935,
+      "expected_max_sharpe_null": 0.5511372261422394,
+      "n_trials": 36.0,
+      "sharpe_annual": 0.7120055924407513,
+      "skewness": 1.5728230772271468,
+      "kurtosis": 16.264333139113887
+    },
+    "cscv_pbo": {
+      "pbo": 0.6142857142857143,
+      "mean_logit": -0.48964768507387707,
+      "median_logit": -0.27193371548364165,
+      "mean_is_best_sharpe": 1.0481175589493408,
+      "mean_oos_selected_sharpe": 0.11152304555892557,
+      "prob_oos_loss": 0.38571428571428573,
+      "n_blocks": 8,
+      "n_combinations": 70,
+      "n_trials": 36
+    },
+    "multiple_testing_bh_top5": [
+      {
+        "trial_id": "trial_0017",
+        "t_stat": 1.4247574627573165,
+        "raw_p_value": 0.15441076304508194,
+        "adjusted_p_value": 0.8304327080330768,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0030",
+        "t_stat": 1.628712739517634,
+        "raw_p_value": 0.10355901836806503,
+        "adjusted_p_value": 0.8304327080330768,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0029",
+        "t_stat": 1.6603296139611015,
+        "raw_p_value": 0.0970324705616632,
+        "adjusted_p_value": 0.8304327080330768,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0028",
+        "t_stat": 1.7130096774499686,
+        "raw_p_value": 0.08689298555468183,
+        "adjusted_p_value": 0.8304327080330768,
+        "method": "bh"
+      },
+      {
+        "trial_id": "trial_0024",
+        "t_stat": 0.9887092073693886,
+        "raw_p_value": 0.3229460531239743,
+        "adjusted_p_value": 0.8304327080330768,
+        "method": "bh"
+      }
+    ]
+  },
+  "top5_grid_A1": [
+    {
+      "drop_pct": 0.08,
+      "surge_pct": 0.07,
+      "total_return": 1.3811093879043246,
+      "cagr": 0.13371120307982087,
+      "sharpe": 1.0784476660131117,
+      "max_drawdown": -0.15938197761432005,
+      "win_rate": 1.0,
+      "closed_trades": 4.0
+    },
+    {
+      "drop_pct": 0.08,
+      "surge_pct": 0.06,
+      "total_return": 0.8748559341326252,
+      "cagr": 0.09518062722833309,
+      "sharpe": 0.8771499503490383,
+      "max_drawdown": -0.15938197761432005,
+      "win_rate": 1.0,
+      "closed_trades": 4.0
+    },
+    {
+      "drop_pct": 0.04,
+      "surge_pct": 0.07,
+      "total_return": 3.5583997794324507,
+      "cagr": 0.24537315018496786,
+      "sharpe": 0.7327683685662839,
+      "max_drawdown": -0.6763007450233256,
+      "win_rate": 0.7345132743362832,
+      "closed_trades": 113.0
+    },
+    {
+      "drop_pct": 0.04,
+      "surge_pct": 0.08,
+      "total_return": 3.1111305561053983,
+      "cagr": 0.22690694582461934,
+      "sharpe": 0.6946161922407678,
+      "max_drawdown": -0.676318754662069,
+      "win_rate": 0.8045977011494253,
+      "closed_trades": 87.0
+    },
+    {
+      "drop_pct": 0.08,
+      "surge_pct": 0.08,
+      "total_return": 0.9270563094553748,
+      "cagr": 0.09953982237248771,
+      "sharpe": 0.6641563486937224,
+      "max_drawdown": -0.3677138239171409,
+      "win_rate": 1.0,
+      "closed_trades": 4.0
+    }
+  ],
+  "top5_grid_A2": [
+    {
+      "drop_pct": 0.07,
+      "surge_pct": 0.07,
+      "total_return": 1.9315085869761042,
+      "cagr": 0.1683322273589265,
+      "sharpe": 0.7120055924407513,
+      "max_drawdown": -0.6183910716754413,
+      "win_rate": 0.8378378378378378,
+      "closed_trades": 37.0
+    },
+    {
+      "drop_pct": 0.07,
+      "surge_pct": 0.08,
+      "total_return": 1.991784053733717,
+      "cagr": 0.17177697202385556,
+      "sharpe": 0.666931319578891,
+      "max_drawdown": -0.6454939690581711,
+      "win_rate": 0.9545454545454546,
+      "closed_trades": 44.0
+    },
+    {
+      "drop_pct": 0.08,
+      "surge_pct": 0.03,
+      "total_return": 0.490190794797031,
+      "cagr": 0.05940016869911724,
+      "sharpe": 0.6581693769259613,
+      "max_drawdown": -0.08803589793831124,
+      "win_rate": 0.6666666666666666,
+      "closed_trades": 9.0
+    },
+    {
+      "drop_pct": 0.06,
+      "surge_pct": 0.08,
+      "total_return": 2.103061338171199,
+      "cagr": 0.17798342544687573,
+      "sharpe": 0.6375428371514912,
+      "max_drawdown": -0.6453575881684608,
+      "win_rate": 0.9230769230769231,
+      "closed_trades": 65.0
+    },
+    {
+      "drop_pct": 0.04,
+      "surge_pct": 0.08,
+      "total_return": 2.1079154450671997,
+      "cagr": 0.17824980239264665,
+      "sharpe": 0.6037582579639248,
+      "max_drawdown": -0.6869718956737147,
+      "win_rate": 0.8253968253968254,
+      "closed_trades": 63.0
+    }
+  ],
+  "top5_grid_B1": [
+    {
+      "drop_pct": 0.05,
+      "surge_pct": 0.08,
+      "cagr": 0.14241208433515862,
+      "sharpe": 0.537255430596392,
+      "max_drawdown": -0.7340568674857516,
+      "closed_trades": 25.0,
+      "win_rate": 0.52
+    },
+    {
+      "drop_pct": 0.08,
+      "surge_pct": 0.08,
+      "cagr": 0.08116795630569995,
+      "sharpe": 0.4692945892479249,
+      "max_drawdown": -0.3655997636279571,
+      "closed_trades": 9.0,
+      "win_rate": 0.5555555555555556
+    },
+    {
+      "drop_pct": 0.06,
+      "surge_pct": 0.08,
+      "cagr": 0.09700453677217502,
+      "sharpe": 0.4461067051816861,
+      "max_drawdown": -0.7321583160617047,
+      "closed_trades": 18.0,
+      "win_rate": 0.5
+    },
+    {
+      "drop_pct": 0.04,
+      "surge_pct": 0.08,
+      "cagr": 0.09387554487983585,
+      "sharpe": 0.42824907705725607,
+      "max_drawdown": -0.7166293459861375,
+      "closed_trades": 27.0,
+      "win_rate": 0.5185185185185185
+    },
+    {
+      "drop_pct": 0.03,
+      "surge_pct": 0.08,
+      "cagr": 0.08493792464354843,
+      "sharpe": 0.40904849823096945,
+      "max_drawdown": -0.7543706440088787,
+      "closed_trades": 28.0,
+      "win_rate": 0.5357142857142857
+    }
+  ],
+  "b1_same_day_both_triggers": 1,
+  "b2_same_day_both_triggers": 1
+}

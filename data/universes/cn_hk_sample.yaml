@@ -1,0 +1,13 @@
+name: cn_hk_sample
+description: Starter sample universe spanning both A-share and Hong Kong markets
+market: MIXED
+benchmark: 000300.SH
+symbols:
+  - 600519.SH
+  - 000001.SZ
+  - 600036.SH
+  - 300750.SZ
+  - 0700.HK
+  - 9988.HK
+  - 3690.HK
+  - 0005.HK

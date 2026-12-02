@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data & experiment outputs (keep sample/configs tracked, ignore large generated data by default if desired)
+# Note: data/raw and data/processed are local cache; metadata/universes can be tracked
+data/raw/*.parquet
+data/processed/*.parquet
+data/fundamentals/*.parquet
+experiments/
+
+# OS
+.DS_Store

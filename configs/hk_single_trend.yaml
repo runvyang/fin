@@ -1,0 +1,46 @@
+name: hk_single_trend
+description: HK Tencent (0700.HK) stateful Volatility-Filtered Breakout Trend strategy with ATR trailing stop
+tags: [hk, single-stock, class-strategy]
+
+symbols:
+  - 0700.HK
+benchmark: HSI.HK
+start_date: "2020-01-01"
+end_date: "2026-12-31"
+price_field: adj
+
+strategy:
+  name: trend_filter
+  params:
+    breakout_window: 30
+    trend_ma_window: 90
+    atr_window: 14
+    atr_stop_mult: 2.5
+    max_annual_vol: 0.70
+
+portfolio:
+  initial_cash: 1000000.0
+  rebalance_freq: daily
+  sizing_method: equal_weight
+  max_position_weight: 1.0
+  cash_buffer: 0.02
+
+execution:
+  execution_price: next_open
+  enforce_lot_size: true
+  enforce_price_limits: false
+  enforce_t_plus_1: false
+  enforce_suspensions: true
+
+costs:
+  market: HK
+  commission_rate: 0.0003    # 0.03% (万3) both sides
+  min_commission: 3.0        # 3 HKD minimum per order
+  stamp_duty_buy: 0.0010     # 0.10% (千1) on buy (post-Nov 2023 rule)
+  stamp_duty_sell: 0.0010    # 0.10% (千1) on sell
+  transfer_fee_rate: 0.000085 # 0.0085% SFC/AFRC/HKEX levies both sides
+  slippage_bps: 5.0
+  cost_multiplier: 1.0
+
+save_experiment: true
+generate_report: true

@@ -1,0 +1,49 @@
+name: hk_portfolio_multifactor
+description: Multi-stock HK weekly rebalanced cross-sectional multi-factor portfolio
+tags: [hk, multi-stock, cross-sectional, weekly]
+
+universe: hk_core
+benchmark: HSI.HK
+start_date: "2020-01-01"
+end_date: "2026-12-31"
+price_field: adj
+
+strategy:
+  name: multifactor_cs
+  params:
+    mom_lookback: 60
+    mom_skip: 5
+    vol_window: 20
+    rev_window: 5
+    w_momentum: 0.55
+    w_low_vol: 0.30
+    w_reversal: 0.15
+
+portfolio:
+  initial_cash: 1000000.0
+  rebalance_freq: weekly
+  rebalance_weekday: 0
+  sizing_method: rank_weight
+  top_n: 3
+  max_position_weight: 0.45
+  cash_buffer: 0.02
+
+execution:
+  execution_price: next_open
+  enforce_lot_size: true
+  enforce_price_limits: false
+  enforce_t_plus_1: false
+  enforce_suspensions: true
+
+costs:
+  market: HK
+  commission_rate: 0.0003
+  min_commission: 3.0
+  stamp_duty_buy: 0.0010
+  stamp_duty_sell: 0.0010
+  transfer_fee_rate: 0.000085
+  slippage_bps: 5.0
+  cost_multiplier: 1.0
+
+save_experiment: true
+generate_report: true

@@ -1,0 +1,2595 @@
+{
+  "symbols": {
+    "000001.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "f2adaf8623a0e45f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000002.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d4028f32619c0581",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000063.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8a068da8ff050f96",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "0001.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "147a184be54d5b2a",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "000100.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "82aa3174ee071375",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000157.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "7d37ad2007f9447c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000166.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8dd42b76787a6a73",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "0002.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "4d803779c5e90630",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0003.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "b38056759a2e2055",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "000300.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2e6180e176e9482d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000301.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "bfb6851961ee6f3d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000333.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "f0d679ad1f749d3d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000338.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "bc2ff3d8b5fce42c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000408.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d674bf3161fa2b2a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000425.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c43995fff6e1ee89",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "0005.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "18907f6353533e02",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "000538.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3f7c7064e7b0080c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000568.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "820dd479da221339",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000596.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "38c6a1c1431ea3f0",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "0006.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "b049eaa67f4546cb",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "000617.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1a183b3828122761",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000625.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ce96704b43fc3583",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000630.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "5fb0219bc9ddd8c8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000651.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cf8917d5f1434e35",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000657.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "776852fd79832efa",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000708.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "72b446ca15daedf1",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000725.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0e352e2ef9eb385d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000768.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "b841b6431525e87e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000776.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4acf449ace200ea0",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000792.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e46b1aace06fdb33",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000807.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "fc61b20c1a72b6cc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000858.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "094a05cb01aa734f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000895.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2a3a366587c3a539",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000938.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8791f1f00b6ed218",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000963.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8742c56a7b03d25f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000975.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e36e180aa637cfdb",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000977.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "03263952e4929d1c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000988.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "a20a449c30a21833",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "000999.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1fd35bc6dd7efecc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "0011.HK": {
+      "end_date": "2026-01-14",
+      "rows": 1485,
+      "sha256": "0ad2b099c96a736d",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0012.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "a0a40cc1dd9df46b",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "001280.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 242,
+      "sha256": "f80f661706871271",
+      "source": "baostock",
+      "start_date": "2025-12-03"
+    },
+    "001391.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 466,
+      "sha256": "efc9a4713deff19f",
+      "source": "baostock",
+      "start_date": "2024-12-30"
+    },
+    "0016.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "f75a9e3725c576a1",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0017.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1689,
+      "sha256": "ee06459de4215c6f",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "001965.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "38b69ba436cacf01",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "001979.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "16345b9ad4082145",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002001.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "787785c652797c53",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002027.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d0a35b1d380de463",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002028.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "9e23003d3db38c82",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002049.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1e6fae0ca05bf510",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002050.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "73761f6b4aa99ebe",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002074.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "95f9f32afc9b9990",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002142.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "164b42749d4ed7da",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002179.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "fe356d3290ba88e6",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002202.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "76b68a32e85de6e1",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002230.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e1bf3dcfc0fc2dd3",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002236.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "64ea733b5581c670",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002241.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "873f9648e75272fe",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002294.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "06b3cc348f142210",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002304.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "493afdd200b0f5dc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002311.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8a5b73c74981c01f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002352.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "261a880226b57134",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002353.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "a2857cc56a8f5737",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002371.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "42627eec5befdbd8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002384.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c949c8746740743f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002415.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1828af3d0ca4c72a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002422.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "9cbf75c2c3368a05",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002460.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c7a09f0209795ac0",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002463.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "220d861961ebf888",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002466.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c5b29b4762cf278e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002475.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "908492cace424937",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002493.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3c46722a96e8fc8e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002532.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2cde54a18828e995",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002558.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0b3c686c0a69e5ed",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002594.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "12ea8374b5be584b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002600.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cfe957ace8be149a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002602.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "add362350d0c9eb2",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002625.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "54e2716dd4a94b5e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002648.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "6688aa50f410d220",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "0027.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "125d32002128c6e8",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "002709.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "72818f802fba947b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002714.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "48b2499036ab725e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002736.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8bde5587d7460b88",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002837.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "40fe55f7961fc341",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002916.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "43b3c01df10e2c02",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002920.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "03a5005a6a605b56",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "002938.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d6685887c973a8b3",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "003816.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8a56d639296fa44a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "0066.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "e04306d9949b60af",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0101.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "94e84d22c62784c6",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0175.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "52e8cfb27b2530ea",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0241.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "83d9ca541744171b",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0267.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "c98fda84a8f793a5",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0288.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "7efec653a7105b68",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0386.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "27c8afc980715a9b",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0388.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "2feeff6877f381dd",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0669.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "19dac7a7fb774731",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0688.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "b60c4927693e2266",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0700.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "be9b74999d28b224",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0762.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "de3bf99d7949fd21",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0823.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1701,
+      "sha256": "c719acd0eecb9849",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0857.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "fe7b71eddf0e45eb",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0883.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "26c99aee189055a5",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0939.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "656f7457f299de11",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0941.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "15edc505c506f6fa",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0960.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "e4f98e349f1a11a8",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0968.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "5968a33e2bbfc141",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0981.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "08e2874caac709e4",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "0992.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "2cfc15c315bb2d50",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1038.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "882d0d46c07ad748",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1044.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "cdcaa1626d674129",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1088.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "9b5ba5d6d2685a8c",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1093.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "f345ed79fa3f1830",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1109.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "2971fc1cc5fdc616",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1113.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "d49e680b34df2504",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1177.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "cef0a6e577313f21",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1211.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "00dc3ef0eb4299a3",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1299.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "2ddb1a05e362d903",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1378.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "9be1de7caf72e5a8",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1398.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "0a3b4d1e517e3f1e",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1876.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "e744ac267cba864a",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1928.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "c4662a88462dfc34",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1929.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "4f2bedbec466e3ed",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "1997.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1699,
+      "sha256": "f0eca75d34aa6eb4",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2020.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "b2c2de6010512bca",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2269.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1692,
+      "sha256": "5d3563345727e6c0",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2313.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "84a7319a6f60eb5f",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2318.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "01497f5496244838",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2319.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "8cfc7c7bf64ff9ea",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2331.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "8192ecbb38d23750",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2382.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "8149624d80a2ac4d",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2388.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "cd2493de74feb872",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2628.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "10704981eeac4247",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "2688.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1696,
+      "sha256": "efd3ab11ee96d8f8",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "300014.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2ad3b00cbbed3836",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300015.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3210c0a5d2c40730",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300033.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "27a1b10ce67e0a88",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300059.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "7d180dddb72f64bc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300122.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1d688357f41114e2",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300124.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "61991deb185bc652",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300251.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "81ffc06cacdc115f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300274.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "eb7f2e04a2a0f516",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300308.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "523f910e8a720dc5",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300316.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "aa790725c943bb8c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300394.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d4c40c4b6fe3c360",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300408.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "f5e63b932862bbbf",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300413.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4f549694ef61112e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300418.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "fee1ae3451f5ad08",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300433.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1400f80d08b651e6",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300442.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e8bbb757d8d71844",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300450.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cc78f1e9f7bacca8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300476.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "b513437623437b95",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300498.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0b38c37afbae0102",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300502.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "294473063bc7b6dd",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300628.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "9ff7edc3b8865e3a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300661.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ec874b4fa74a4ebf",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300750.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "5571c9e82b97bea3",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300760.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0d5064628ca135ad",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300803.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "9d1635103f1661dc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "300832.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1593,
+      "sha256": "46c6ae4d3a979307",
+      "source": "baostock",
+      "start_date": "2020-05-12"
+    },
+    "300866.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1521,
+      "sha256": "4129c84d01e1fbe8",
+      "source": "baostock",
+      "start_date": "2020-08-24"
+    },
+    "300896.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1496,
+      "sha256": "eb84b0f58b847288",
+      "source": "baostock",
+      "start_date": "2020-09-28"
+    },
+    "300999.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1489,
+      "sha256": "e5d6e4bc7cd1cb74",
+      "source": "baostock",
+      "start_date": "2020-10-15"
+    },
+    "301165.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 978,
+      "sha256": "29be7f87cac9b32a",
+      "source": "baostock",
+      "start_date": "2022-11-21"
+    },
+    "301236.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1145,
+      "sha256": "174783c196118924",
+      "source": "baostock",
+      "start_date": "2022-03-15"
+    },
+    "301269.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1053,
+      "sha256": "7c5350cc5dce7c08",
+      "source": "baostock",
+      "start_date": "2022-07-29"
+    },
+    "301308.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1048,
+      "sha256": "b8cda679b1883cbf",
+      "source": "baostock",
+      "start_date": "2022-08-05"
+    },
+    "302132.SZ": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "f007cd3e8621f45b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "3690.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "4cdcf57a51f3fbb9",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "3968.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "7e111a05353f02fd",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "3988.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "cec7d8c6ab267b79",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "600000.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "95ab4a25412475b5",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600009.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d11cc54dd023ce60",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600010.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "84bb457590a3e883",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600011.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "42e9e64a3025e91d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600015.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "87138858d2d2a336",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600016.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "6563f712d2c045c2",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600018.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "dd9d5bb0a3b03e6a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600019.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ddc08bf5e719b644",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600023.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1bf8d6e65d5dce56",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600025.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "bfc006fa9043f6f8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600026.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e3c8c7dbc21b0c7f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600027.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d3331d2c46e1b500",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600028.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "be713cb987033088",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600029.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "34af3127edfaae80",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600030.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4c0be569df8e5cd1",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600031.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "224a920c4ec157ba",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600036.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d97b8bc3c8702281",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600039.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ff870f8640c7497e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600048.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8c3c57538ff86e7c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600050.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "61f9bc4da9d29a1f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600061.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "64e7926a0862b755",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600066.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "641bf91e21dec0e4",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600085.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1f997d854b26e2c8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600089.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "f67036081565ac36",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600104.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "6e26544f4990b975",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600111.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "7f11a9cb250925f0",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600115.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3e6c26d1d3c1d40c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600118.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "9c18a29c115d20d4",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600150.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "a8bc9bc8ddda1ebc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600160.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2391627015b39259",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600176.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "20f7579f6557975e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600183.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "6afd64f39cd5f428",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600188.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2bce8e8fc6d29b80",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600196.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3d8ddbd3e74f0d8e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600219.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "89ea627e2aab10c7",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600221.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "399cdc72d651f534",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600233.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "100463baba0f2fe2",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600276.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4f860ac174cd431e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600309.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "19d66f27152e28a8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600346.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "6f9215fb353b6b98",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600362.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4a9875380448dfc3",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600372.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "08eb8dc3e9e32d6d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600406.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "01fa399c69f898d2",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600415.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "945f8af8ea099a3a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600426.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "683aad72e1e42f16",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600436.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "de5fb7e4423f7ba0",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600438.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "019c5cb23cdaf23f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600460.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "23c4dde176cc575d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600482.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "68bb266737c84cb3",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600489.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0a637ef5267354ea",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600515.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "23e222d49a088b06",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600519.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "65ad9669e35d539f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600522.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "18603ba13d3bc223",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600547.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "5ac796f05b5cca56",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600549.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "bb3997d1d5109826",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600570.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "17c7049ceddaeff6",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600584.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8a948e1d50452f51",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600585.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "7cc09c9a513c1c65",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600588.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cf5860d8f6fafcb4",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600600.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ed4ded7146d042a6",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600660.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "a26d538189fe6532",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600674.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c9c4974ad1ae6b77",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600690.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "bb80ee190c675698",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600741.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ce7ff278ff65a007",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600760.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e3bca51035412c88",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600795.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "eed2dfdbf3f71abd",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600803.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "87db7c0b087dd604",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600809.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "19e783dc5b630ce5",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600845.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "950b804bc49eb3c7",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600875.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ec5dfb0f7cd786c6",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600886.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2df984ef5ea041ce",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600887.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2b3469880071551a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600893.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2e60707bc505a909",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600900.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "980f54de5d046000",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600905.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1329,
+      "sha256": "66c9dac3354be1ea",
+      "source": "baostock",
+      "start_date": "2021-06-10"
+    },
+    "600918.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1577,
+      "sha256": "62c88ee5b5c7af5e",
+      "source": "baostock",
+      "start_date": "2020-06-03"
+    },
+    "600919.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "8c8337ac8b81923f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600926.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "6e2cba3d22be7529",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600930.SH": {
+      "end_date": "2026-12-02",
+      "rows": 336,
+      "sha256": "2fc8ff28f94d9d67",
+      "source": "baostock",
+      "start_date": "2025-07-16"
+    },
+    "600938.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1120,
+      "sha256": "65300dfacac777fa",
+      "source": "baostock",
+      "start_date": "2022-04-21"
+    },
+    "600941.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1189,
+      "sha256": "d9b8772aff04eeb0",
+      "source": "baostock",
+      "start_date": "2022-01-05"
+    },
+    "600958.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cb40c7ce6dc0e654",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600989.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0ab732a75f608ada",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "600999.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e368a1dcdbaee0bd",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601006.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "592a4fffe12fef17",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601009.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "b6e4bf34c5531f60",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601012.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "a2a6db5d0b793f6f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601018.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "44392a9fc08de24d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601021.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c013e0b5584dbd0d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601058.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "681920bb8a07c1dc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601066.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "b354ea4ea2ee71cc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601077.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4e0607e11de83823",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601088.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "9a536983009cce12",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601100.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "bb825da4bcaadb36",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601111.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "87641715d32a540c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601117.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "fe7158c7119b186e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601127.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "09709b78be6dd13f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601136.SH": {
+      "end_date": "2026-12-02",
+      "rows": 955,
+      "sha256": "a43abc317ea6262e",
+      "source": "baostock",
+      "start_date": "2022-12-22"
+    },
+    "601138.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "60242e30ee8d4157",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601166.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3373fa51638dbedd",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601169.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d1a7704ffa404aa8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601186.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "03cdfc820e91908f",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601211.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "7cbd108c890bf0f5",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601225.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c4c0f4f15ee55d1c",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601229.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "fc4873f517255497",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601238.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "70ca9e16015fe1d0",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601288.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "af2c78c2af424d68",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601318.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ae0eaad80b8459ed",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601319.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "b23b975dc8b642fe",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601328.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "aa2f51ab8a4b1c2d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601336.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "487cff95803c936a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601360.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e8a43ad09b8164e7",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601377.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cb01d8046b632ebd",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601390.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "84194ea1e9305c64",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601398.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "93997cf207ffdc3b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601456.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1537,
+      "sha256": "8732ec809054bb30",
+      "source": "baostock",
+      "start_date": "2020-07-31"
+    },
+    "601600.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "99a66fb02f3e5f66",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601601.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "5c1eff13fd214539",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601607.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "56476a6fc47f384d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601618.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "67600a695baa857a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601628.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2e87223c4a93dd30",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601633.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "a327f609fee5ae87",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601658.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "b00a6024c5e3a42b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601668.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "a7677ed5fc345f2e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601669.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ffc1fcc85d41a742",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601688.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "14f8c1adf5486e0a",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601689.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "124fb38fefd95676",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601698.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "39a1170c774c6406",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601727.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3934587b39a5fb83",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601728.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1279,
+      "sha256": "bdda7d01cca15c22",
+      "source": "baostock",
+      "start_date": "2021-08-20"
+    },
+    "601766.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c171380c8d143da9",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601788.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "13f564fb4c0728c5",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601800.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e2bfae491df54843",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601816.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1666,
+      "sha256": "08db84307919b5ba",
+      "source": "baostock",
+      "start_date": "2020-01-16"
+    },
+    "601818.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "27ec08648d837243",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601825.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1280,
+      "sha256": "5534dfbce830904c",
+      "source": "baostock",
+      "start_date": "2021-08-19"
+    },
+    "601838.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "dd786b97044c2eab",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601857.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "ffcb2e8faa7f135d",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601868.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1254,
+      "sha256": "c948710553dd3da4",
+      "source": "baostock",
+      "start_date": "2021-09-28"
+    },
+    "601872.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "5148bbc3d0ffba58",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601877.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2bd1362a33231910",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601878.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0abf649b075aa4a2",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601881.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "c48af1f7c18092e8",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601888.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "5f798ee56ff24870",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601898.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "2916f92b34810e5e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601899.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "11e8d5520aa5b5e9",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601901.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "507ec543e7c2a5a9",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601916.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d6746799b7f471d0",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601919.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3fee52302f081a83",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601939.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "9d2780cd32b782b6",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601985.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "d8ebf59ccf1491dc",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601988.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "0fd02fbfdc1c3cf1",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "601995.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1477,
+      "sha256": "26b615233d7bd789",
+      "source": "baostock",
+      "start_date": "2020-11-02"
+    },
+    "601998.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "6d17e3dd877da525",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603019.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "92fdfd5c8b430986",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603259.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "bca5af2632aa111e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603260.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "880e1e685d659e76",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603288.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cc2b2e8d3ab42e7e",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603296.SH": {
+      "end_date": "2026-12-02",
+      "rows": 804,
+      "sha256": "4d0af67775303968",
+      "source": "baostock",
+      "start_date": "2023-08-08"
+    },
+    "603369.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "07f577a57983e94b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603392.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1599,
+      "sha256": "262b12c0b2e21672",
+      "source": "baostock",
+      "start_date": "2020-04-29"
+    },
+    "603501.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1065b7cf6f54c11b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603799.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1c98401565112a3b",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603893.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1656,
+      "sha256": "866c4f701b29f4ab",
+      "source": "baostock",
+      "start_date": "2020-02-07"
+    },
+    "603986.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "e9151dca87508486",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "603993.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "3c76cd88c98f1d04",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "605117.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1363,
+      "sha256": "06b516ed76acab8e",
+      "source": "baostock",
+      "start_date": "2021-04-20"
+    },
+    "605499.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1339,
+      "sha256": "a81f6174125bdbad",
+      "source": "baostock",
+      "start_date": "2021-05-27"
+    },
+    "6618.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1471,
+      "sha256": "ae716d157e3c267f",
+      "source": "akshare",
+      "start_date": "2020-12-08"
+    },
+    "6690.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1460,
+      "sha256": "44b452f05626effd",
+      "source": "akshare",
+      "start_date": "2020-12-23"
+    },
+    "6862.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "945eb848394f0385",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "688008.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "cb2519fe404b5c89",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "688009.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "67f50f05bc8ca7ad",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "688012.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4147ef49a0b838ef",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "688036.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "4a20b633dfaad714",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "688041.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1043,
+      "sha256": "57c03dd4988aec0d",
+      "source": "baostock",
+      "start_date": "2022-08-12"
+    },
+    "688047.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1078,
+      "sha256": "4c3f64d47480d57b",
+      "source": "baostock",
+      "start_date": "2022-06-24"
+    },
+    "688072.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1121,
+      "sha256": "1c9ef4c70234dab3",
+      "source": "baostock",
+      "start_date": "2022-04-20"
+    },
+    "688082.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1222,
+      "sha256": "b1245b840df9b27d",
+      "source": "baostock",
+      "start_date": "2021-11-18"
+    },
+    "688111.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1676,
+      "sha256": "1b0a48b5c6074011",
+      "source": "baostock",
+      "start_date": "2020-01-02"
+    },
+    "688126.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1606,
+      "sha256": "f5765f8c141b244c",
+      "source": "baostock",
+      "start_date": "2020-04-20"
+    },
+    "688183.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1400,
+      "sha256": "8a77fa504e45687d",
+      "source": "baostock",
+      "start_date": "2021-02-25"
+    },
+    "688223.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1174,
+      "sha256": "c906db56c78ed37f",
+      "source": "baostock",
+      "start_date": "2022-01-26"
+    },
+    "688256.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1546,
+      "sha256": "07ccb1354d1383ca",
+      "source": "baostock",
+      "start_date": "2020-07-20"
+    },
+    "688271.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1037,
+      "sha256": "a6bdae1409be0736",
+      "source": "baostock",
+      "start_date": "2022-08-22"
+    },
+    "688303.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1300,
+      "sha256": "9fb4ffb382ea1d84",
+      "source": "baostock",
+      "start_date": "2021-07-22"
+    },
+    "688396.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1642,
+      "sha256": "5aad9b85a706209d",
+      "source": "baostock",
+      "start_date": "2020-02-27"
+    },
+    "688472.SH": {
+      "end_date": "2026-12-02",
+      "rows": 844,
+      "sha256": "daf31dfc620d96ed",
+      "source": "baostock",
+      "start_date": "2023-06-09"
+    },
+    "688506.SH": {
+      "end_date": "2026-12-02",
+      "rows": 945,
+      "sha256": "ba2f7f12d46f9025",
+      "source": "baostock",
+      "start_date": "2023-01-06"
+    },
+    "688521.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1525,
+      "sha256": "58668be696baddc5",
+      "source": "baostock",
+      "start_date": "2020-08-18"
+    },
+    "688981.SH": {
+      "end_date": "2026-12-02",
+      "rows": 1548,
+      "sha256": "e7b9a27c394ec5e3",
+      "source": "baostock",
+      "start_date": "2020-07-16"
+    },
+    "9618.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1588,
+      "sha256": "aac40d53ff573281",
+      "source": "akshare",
+      "start_date": "2020-06-18"
+    },
+    "9633.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1532,
+      "sha256": "c32287fe4b635f3e",
+      "source": "akshare",
+      "start_date": "2020-09-08"
+    },
+    "9888.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1400,
+      "sha256": "60f577faea0b1550",
+      "source": "akshare",
+      "start_date": "2021-03-23"
+    },
+    "9961.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1384,
+      "sha256": "12a3769b368fb993",
+      "source": "akshare",
+      "start_date": "2021-04-19"
+    },
+    "9988.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "65b10d6b0aef37ec",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    },
+    "9999.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1593,
+      "sha256": "6e26f2083d22d404",
+      "source": "akshare",
+      "start_date": "2020-06-11"
+    },
+    "HSI.HK": {
+      "end_date": "2026-12-01",
+      "rows": 1702,
+      "sha256": "7b4641ff1f4ed1f7",
+      "source": "akshare",
+      "start_date": "2020-01-02"
+    }
+  },
+  "updated_at": "2026-12-02T12:31:32.596326+00:00"
+}

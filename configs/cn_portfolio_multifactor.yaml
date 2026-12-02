@@ -1,0 +1,50 @@
+name: cn_portfolio_multifactor
+description: Multi-stock A-share weekly rebalanced cross-sectional multi-factor portfolio (momentum + low vol + reversal)
+tags: [cn, multi-stock, cross-sectional, weekly]
+
+universe: cn_core
+benchmark: 000300.SH
+start_date: "2020-01-01"
+end_date: "2026-12-31"
+price_field: adj
+
+strategy:
+  name: multifactor_cs
+  params:
+    mom_lookback: 60
+    mom_skip: 5
+    vol_window: 20
+    rev_window: 5
+    w_momentum: 0.55
+    w_low_vol: 0.30
+    w_reversal: 0.15
+
+portfolio:
+  initial_cash: 1000000.0
+  rebalance_freq: weekly
+  rebalance_weekday: 0
+  sizing_method: inverse_vol
+  top_n: 3
+  max_position_weight: 0.45
+  cash_buffer: 0.02
+  vol_lookback: 20
+
+execution:
+  execution_price: next_open
+  enforce_lot_size: true
+  enforce_price_limits: true
+  enforce_t_plus_1: true
+  enforce_suspensions: true
+
+costs:
+  market: CN
+  commission_rate: 0.00025
+  min_commission: 5.0
+  stamp_duty_buy: 0.0
+  stamp_duty_sell: 0.0005
+  transfer_fee_rate: 0.00001
+  slippage_bps: 5.0
+  cost_multiplier: 1.0
+
+save_experiment: true
+generate_report: true

@@ -1,0 +1,60 @@
+[project]
+name = "quantlab"
+version = "0.1.0"
+description = "Personal quantitative research and backtesting platform for A-share and Hong Kong equities"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "akshare>=1.14.0",
+    "baostock>=0.8.8",
+    "yfinance>=0.2.40",
+    "pandas>=2.1.0,<3.0.0",
+    "polars>=1.0.0",
+    "pyarrow>=15.0.0,<20.0.0",
+    "numpy>=1.26.0,<2.0.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.4.0",
+    "vectorbt>=0.26.2",
+    "plotly>=5.20.0,<6.0.0",
+    "pyyaml>=6.0.1",
+    "pydantic>=2.6.0",
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+    "tabulate>=0.9.0",
+    "jupyterlab>=4.1.0",
+    "ipykernel>=6.29.0",
+    "nbformat>=5.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-cov>=5.0.0",
+    "ruff>=0.4.0",
+]
+
+[project.scripts]
+quantlab = "quantlab.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quantlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501", "E741"]
+
+[tool.uv]
+python-preference = "only-managed"
+

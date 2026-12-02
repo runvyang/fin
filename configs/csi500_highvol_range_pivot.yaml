@@ -1,0 +1,55 @@
+name: csi500_highvol_range_pivot
+description: Full 500-stock CSI 500 High-Volatility Sideways Dynamic-Pivot strategy (60d Top-3 adaptive + slope 30% buffer)
+tags: [cn, csi500, highvol, sideways, dynamic-pivot]
+
+universe: csi500
+benchmark: 000905.SH
+start_date: "2020-01-01"
+end_date: "2026-12-31"
+price_field: adj
+
+strategy:
+  name: highvol_range_pivot
+  params:
+    window: 60
+    vol_mode: cross_sectional
+    vol_top_pct: 0.40
+    min_high_vol_cs: 0.35
+    min_box_width: 0.20
+    er_trend_threshold: 0.25
+    r2_trend_threshold: 0.45
+    net_ret_trend_threshold: 0.12
+    confirm_days: 3
+    pivot_mode: midpoint
+    extreme_rank_k: 3
+    buffer_ratio: 0.30
+    apply_buffer_in_eod: false
+    slope_adaptive: true
+
+portfolio:
+  initial_cash: 2000000.0
+  rebalance_freq: daily
+  sizing_method: equal_weight
+  top_n: 15
+  max_position_weight: 0.10
+  cash_buffer: 0.02
+
+execution:
+  execution_price: next_open
+  enforce_lot_size: true
+  enforce_price_limits: true
+  enforce_t_plus_1: true
+  enforce_suspensions: true
+
+costs:
+  market: CN
+  commission_rate: 0.00025
+  min_commission: 5.0
+  stamp_duty_buy: 0.0
+  stamp_duty_sell: 0.0005
+  transfer_fee_rate: 0.00001
+  slippage_bps: 5.0
+  cost_multiplier: 1.0
+
+save_experiment: true
+generate_report: true

@@ -1,0 +1,17 @@
+name: cn_core
+description: Representative liquid A-share blue chips across consumer, financials, industrials, and new energy
+market: CN
+benchmark: 000300.SH
+members:
+  - symbol: 600519.SH
+    effective_from: "2010-01-01"
+  - symbol: 000001.SZ
+    effective_from: "2010-01-01"
+  - symbol: 600036.SH
+    effective_from: "2010-01-01"
+  - symbol: 601318.SH
+    effective_from: "2010-01-01"
+  - symbol: 000333.SZ
+    effective_from: "2013-09-18"
+  - symbol: 300750.SZ
+    effective_from: "2018-06-11"

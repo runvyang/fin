@@ -1,0 +1,17 @@
+name: hk_core
+description: Representative liquid Hong Kong blue chips across internet, financials, telecom, and insurance
+market: HK
+benchmark: HSI.HK
+members:
+  - symbol: 0700.HK
+    effective_from: "2010-01-01"
+  - symbol: 0005.HK
+    effective_from: "2010-01-01"
+  - symbol: 0941.HK
+    effective_from: "2010-01-01"
+  - symbol: 1299.HK
+    effective_from: "2010-10-29"
+  - symbol: 3690.HK
+    effective_from: "2018-09-20"
+  - symbol: 9988.HK
+    effective_from: "2019-11-26"
